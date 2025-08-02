@@ -1,0 +1,10 @@
+# Ignore dependencies
+/node_modules/
+/vendor/
+
+# Ignore system files
+.DS_Store
+
+# Ignore logs and environment configs
+*.log
+*.env
